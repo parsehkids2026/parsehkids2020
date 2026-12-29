@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>قسمت ۵ — آواز بخوان</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;900&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FBF6EC;
+    --card:#FFFFFF;
+    --ink:#22303A;
+    --ink-soft:#5B6B73;
+    --curtain:#6E1E3A;
+    --curtain-dark:#48122630;
+    --curtain-deep:#3D0F1F;
+    --gold:#E8B23D;
+    --gold-dark:#7A5510;
+    --teal:#1B7A6E;
+    --line:#E4DCC8;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:'Vazirmatn',sans-serif;line-height:1.9;}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px 80px;}
+
+  /* HERO */
+  .hero{position:relative;padding:56px 24px 30px;text-align:center;}
+  .kicker{
+    display:inline-block;font-family:'JetBrains Mono',monospace;font-weight:600;
+    font-size:14px;letter-spacing:.12em;color:var(--curtain);
+    background:#F6E7EC;padding:6px 16px;border-radius:999px;margin-bottom:18px;
+  }
+  h1{font-size:clamp(30px,5vw,44px);font-weight:900;margin:0 0 10px;color:var(--ink);}
+  .subtitle{font-size:18px;color:var(--ink-soft);max-width:600px;margin:0 auto 30px;}
+  .stage-hero{width:100%;height:auto;display:block;}
+
+  .rail-line{position:relative;border-right:4px dotted var(--line);margin-right:26px;padding-right:40px;}
+  .station{position:relative;margin-bottom:44px;}
+  .station:last-child{margin-bottom:0;}
+  .station-badge{
+    position:absolute;right:-58px;top:0;width:44px;height:44px;border-radius:50%;
+    background:var(--curtain);color:#fff;display:flex;align-items:center;justify-content:center;
+    font-family:'JetBrains Mono',monospace;font-weight:600;font-size:15px;border:4px solid var(--paper);
+  }
+  .station-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 28px;}
+  .station-card h2{margin:0 0 6px;font-size:21px;font-weight:700;color:var(--curtain);}
+  .station-card .desc{margin:0 0 16px;color:var(--ink-soft);font-size:15.5px;}
+  .station-card p{font-size:15.5px;}
+  .station-card ul,.station-card ol{margin:10px 0;padding-right:22px;font-size:15.5px;}
+  .station-card li{margin-bottom:6px;}
+
+  .link-btn{
+    display:inline-flex;align-items:center;gap:8px;background:var(--curtain);color:#fff;
+    text-decoration:none;font-weight:700;font-size:14.5px;padding:11px 20px;border-radius:12px;margin-top:6px;
+  }
+  .link-btn.gold{background:var(--gold);color:#4A3406;}
+  .link-btn small{font-family:'JetBrains Mono',monospace;font-weight:400;opacity:.85;font-size:12px;}
+
+  .chip-row{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0;}
+  .chip{background:#FDF3E4;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14.5px;font-weight:500;}
+
+  .steps{
+    display:flex;flex-direction:column;gap:10px;margin-top:14px;
+  }
+  .step{
+    display:flex;align-items:flex-start;gap:12px;background:#FBF2F4;border:1px solid #F0DDE3;
+    border-radius:12px;padding:12px 14px;
+  }
+  .step .n{
+    font-family:'JetBrains Mono',monospace;font-weight:600;font-size:13px;color:var(--curtain);
+    background:#F6E0E7;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  }
+  .step p{margin:0;font-size:14.5px;}
+
+  .tip{
+    display:flex;gap:10px;background:#FDF3E4;border:1px solid #F0E0BC;border-radius:12px;
+    padding:12px 16px;margin-top:14px;font-size:14.5px;color:var(--gold-dark);
+  }
+
+  .finish{
+    margin-top:60px;background:var(--curtain-deep);color:#F7E9EE;border-radius:20px;
+    padding:34px 30px;text-align:center;
+  }
+  .finish h2{margin:0 0 6px;font-size:22px;}
+  .finish p{color:#E3B8C6;margin:0 0 22px;font-size:15px;}
+  .check-list{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:right;max-width:520px;margin:0 auto;}
+  .check-item{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border-radius:10px;padding:10px 14px;font-size:14px;}
+  .check-item .box{width:18px;height:18px;border-radius:5px;border:2px solid #C98CA3;flex-shrink:0;}
+
+  @media (max-width:600px){
+    .rail-line{margin-right:16px;padding-right:26px;}
+    .station-badge{right:-38px;width:36px;height:36px;font-size:13px;}
+    .check-list{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <span class="kicker">صحنه گروه کر · قسمت ۵</span>
+    <h1>آواز بخوان و خواننده گروه کر شو</h1>
+    <p class="subtitle">نوبت توست که پشت میکروفون بایستی. امروز آواز خواندن را راحت و بازی‌گونه یاد می‌گیری تا به گروه کر ما بپیوندی.</p>
+
+    <svg class="stage-hero" viewBox="0 0 760 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="یک میکروفون روی صحنه زیر نور اسپات‌لایت طلایی، با پرده صحنه در دو طرف">
+      <rect x="0" y="0" width="90" height="190" fill="var(--curtain)"/>
+      <rect x="90" y="0" width="18" height="190" fill="var(--curtain-deep)"/>
+      <rect x="652" y="0" width="18" height="190" fill="var(--curtain-deep)"/>
+      <rect x="670" y="0" width="90" height="190" fill="var(--curtain)"/>
+      <polygon points="380,10 300,175 460,175" fill="var(--gold)" opacity="0.28"/>
+      <line x1="130" y1="170" x2="630" y2="170" stroke="#D8CFB4" stroke-width="4"/>
+      <rect x="365" y="90" width="30" height="70" rx="8" fill="#33404A"/>
+      <ellipse cx="380" cy="82" rx="26" ry="34" fill="#33404A"/>
+      <rect x="366" y="60" width="28" height="8" fill="#586773"/>
+      <rect x="366" y="72" width="28" height="8" fill="#586773"/>
+      <rect x="376" y="160" width="8" height="16" fill="#33404A"/>
+      <ellipse cx="380" cy="178" rx="30" ry="6" fill="#33404A"/>
+      <circle cx="220" cy="40" r="14" fill="var(--gold)"/>
+      <circle cx="540" cy="40" r="14" fill="var(--gold)"/>
+      <circle cx="130" cy="70" r="9" fill="var(--gold)" opacity="0.7"/>
+      <circle cx="630" cy="70" r="9" fill="var(--gold)" opacity="0.7"/>
+    </svg>
+  </div>
+
+  <div class="rail-line">
+
+    <!-- STATION 0 -->
+    <div class="station">
+      <div class="station-badge">0</div>
+      <div class="station-card">
+        <h2>آواز خواندن سخت نیست</h2>
+        <p>هر آدمی صدا دارد، و هر صدایی می‌تواند آواز بخواند. آواز خواندن مثل صحبت کردن است، فقط با نُت! هر چقدر بیشتر تمرین کنی، گوش و صدایت هماهنگ‌تر می‌شود.</p>
+      </div>
+    </div>
+
+    <!-- STATION 1 : Instrument Playground -->
+    <div class="station">
+      <div class="station-badge">1</div>
+      <div class="station-card">
+        <h2>ایستگاه ۱ — بازی با سازهای دنیا</h2>
+        <p class="desc">قبل از خواندن، گوشت را گرم کن. این بازی از گوگل به تو کمک می‌کند با کمک هوش مصنوعی، صداهای سازهای مختلف دنیا را بسازی و بشنوی.</p>
+        <a class="link-btn" href="https://artsandculture.google.com/experiment/8QFo2oQr2uT3pg" target="_blank" rel="noopener">
+          Instrument Playground <small>artsandculture.google.com</small>
+        </a>
+      </div>
+    </div>
+
+    <!-- STATION 2 : Karafun -->
+    <div class="station">
+      <div class="station-badge">2</div>
+      <div class="station-card">
+        <h2>ایستگاه ۲ — کارائوکه با Karafun</h2>
+        <p class="desc">یک آهنگی که دوست داری را پیدا کن و همراه با متنش که روی صفحه می‌آید بخوان.</p>
+        <a class="link-btn" href="https://www.karafun.com/web/discover/کارایوکه" target="_blank" rel="noopener">
+          Karafun · کارایوکه <small>karafun.com</small>
+        </a>
+      </div>
+    </div>
+
+    <!-- STATION 3 : FreddieMeter -->
+    <div class="station">
+      <div class="station-badge">3</div>
+      <div class="station-card">
+        <h2>ایستگاه ۳ — چالش FreddieMeter</h2>
+        <p class="desc">یک آهنگ انتخاب کن و بخوان؛ این ابزار صدایت را می‌سنجد و می‌گوید چقدر به سبک خواننده‌های بزرگ نزدیک شدی.</p>
+        <a class="link-btn" href="https://freddiemeter.withyoutube.com/song-selection" target="_blank" rel="noopener">
+          FreddieMeter <small>freddiemeter.withyoutube.com</small>
+        </a>
+      </div>
+    </div>
+
+    <!-- STATION 4 : lalal.ai -->
+    <div class="station">
+      <div class="station-badge">4</div>
+      <div class="station-card">
+        <h2>ایستگاه ۴ — ساز و آواز جدا کن (برای گروه کر)</h2>
+        <p class="desc">می‌خواهیم این آهنگ‌ها را وارد گروه کرمان کنیم. با این سایت، صدای خواننده را از موزیک جدا می‌کنی و یک نسخه بی‌کلام (Backing Track) برای تمرین گروهی می‌سازی.</p>
+        <div class="steps">
+          <div class="step"><span class="n">1</span><p>فایل mp3 آهنگی که دوست داری را در سایت بارگذاری کن.</p></div>
+          <div class="step"><span class="n">2</span><p>هوش مصنوعی صدای خواننده را از موزیک جدا می‌کند (Vocal Remover).</p></div>
+          <div class="step"><span class="n">3</span><p>فایل بی‌کلام آماده را دانلود کن تا رویش تمرین کنید.</p></div>
+        </div>
+        <a class="link-btn gold" href="https://www.lalal.ai" target="_blank" rel="noopener">
+          lalal.ai <small>Vocal Remover</small>
+        </a>
+      </div>
+    </div>
+
+    <!-- STATION 5 : Karaoke Builder -->
+    <div class="station">
+      <div class="station-badge">5</div>
+      <div class="station-card">
+        <h2>ایستگاه ۵ — ساخت ویدیوی کارائوکه اختصاصی</h2>
+        <p class="desc">با نرم‌افزار Karaoke Builder Maker، ویدیوی کارائوکه با متن فارسی خودت را بساز.</p>
+        <div class="steps">
+          <div class="step"><span class="n">1</span><p>موزیک بی‌کلام ایرانی (همان که از ایستگاه قبل ساختی) را وارد برنامه کن.</p></div>
+          <div class="step"><span class="n">2</span><p>متن شعر فارسی را در نرم‌افزار وارد کن.</p></div>
+          <div class="step"><span class="n">3</span><p>زمان‌بندی تغییر رنگ کلمات را با صدای موزیک تنظیم کن تا کلمه به کلمه هماهنگ شود.</p></div>
+        </div>
+        <a class="link-btn" href="https://www.karaokebuilder.com" target="_blank" rel="noopener">
+          Karaoke Builder <small>karaokebuilder.com</small>
+        </a>
+        <div class="tip">نکته: از این ویدیوها می‌توانیم در تمرین‌های گروه کر استفاده کنیم — همه با هم، کلمه به کلمه، هم‌صدا بخوانیم.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="finish">
+    <h2>پایان قسمت ۵ — آماده صحنه‌ای!</h2>
+    <p>هر کدام را انجام دادی، تیک بزن.</p>
+    <div class="check-list">
+      <div class="check-item"><span class="box"></span>با سازهای دنیا بازی کردم</div>
+      <div class="check-item"><span class="box"></span>در Karafun آواز خواندم</div>
+      <div class="check-item"><span class="box"></span>FreddieMeter را امتحان کردم</div>
+      <div class="check-item"><span class="box"></span>با lalal.ai بی‌کلام ساختم</div>
+      <div class="check-item"><span class="box"></span>ویدیوی کارائوکه ساختم</div>
+      <div class="check-item"><span class="box"></span>آماده‌ام برای گروه کر</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
